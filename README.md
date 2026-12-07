@@ -1,4 +1,4 @@
-## ChanHaeng Lee / 이찬행
+## ChanHaeng Lee
 
 lchmax@korea.ac.kr
 
